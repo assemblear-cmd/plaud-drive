@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Plaud Drive</title>
+<style>
+  body { font: 16px/1.6 -apple-system, system-ui, sans-serif; max-width: 680px; margin: 48px auto; padding: 0 20px; color: #1d1d1f; }
+  h1 { font-size: 28px; margin-bottom: 4px; }
+  h2 { font-size: 20px; margin-top: 40px; }
+  .muted { color: #6e6e73; }
+  a { color: #0066cc; }
+</style>
+</head>
+<body>
+<h1>Plaud Drive</h1>
+<p class="muted">Личное приложение для одного пользователя.</p>
+
+<p>Plaud Drive — персональный помощник, который работает на компьютере владельца. По голосовой или текстовой
+команде владельца он находит нужный файл в его Google Drive, читает текст файла и присылает владельцу ответ
+или презентацию в его личный чат Telegram.</p>
+<p>Приложение не предназначено для других пользователей и не распространяется.</p>
+
+<h2 id="privacy">Политика конфиденциальности</h2>
+<p class="muted">Действует с 8 декабря 2026 года.</p>
+<ul>
+  <li><b>Какой доступ запрашивается.</b> Только чтение файлов Google Drive (scope <code>drive.readonly</code>).
+    Приложение не может создавать, изменять, удалять файлы или менять доступ к ним.</li>
+  <li><b>Как используются данные.</b> Файл читается только по прямой команде владельца, чтобы ответить на его вопрос
+    или сделать по файлу презентацию. Результат отправляется только владельцу.</li>
+  <li><b>Хранение.</b> Ключи доступа хранятся только на компьютере владельца. Временные копии файлов удаляются
+    сразу после извлечения текста. Содержимое файлов не сохраняется.</li>
+  <li><b>Передача третьим лицам.</b> Данные не продаются и не передаются для рекламы. Текст файла обрабатывается
+    ИИ-моделью Claude (Anthropic) только для формирования ответа владельцу.</li>
+  <li><b>Использование данных Google.</b> Использование информации, полученной через Google API, соответствует
+    <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>,
+    включая требования Limited Use.</li>
+  <li><b>Отзыв доступа.</b> Доступ можно отозвать в любой момент на странице
+    <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
+  <li><b>Контакт.</b> <a href="https://github.com/assemblear-cmd">github.com/assemblear-cmd</a></li>
+</ul>
+</body>
+</html>
